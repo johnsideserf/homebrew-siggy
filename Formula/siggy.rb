@@ -2,22 +2,22 @@ class Siggy < Formula
   desc "Terminal-based Signal messenger client"
   homepage "https://siggy.chat"
   license "GPL-3.0-only"
-  version "1.16.1"
+  version "1.17.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c752306020bde314244a9ca8076f13520194f12a180e42262700902a6d555739"
+      url "https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f1d24b52c87aa8aacf113b83d456a7f763dd5c3b9a5e94b9bd8c1049a7f4b2ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-apple-darwin.tar.gz"
-      sha256 "f2a0abeb125980cc0494fc84fa96a2e1c7e23288e156ebc768b47ff681ebeee4"
+      url "https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e164c49ad778647ebc94557cab21d92118e2b4faf691748a466dc17ba829c4e8"
     end
   end
 
   on_linux do
-    url "https://github.com/johnsideserf/siggy/archive/refs/tags/v1.16.1.tar.gz"
-    sha256 "82a2b00d2d15bf27b562618a5503e18029ed38e71d3379cf7e2f6d68ad80bd74"
+    url "https://github.com/johnsideserf/siggy/archive/refs/tags/v1.17.0.tar.gz"
+    sha256 "ced96e763ba83bf4c47f076a00fa9a26eceb9b87c15f121ca936b7771120a6cb"
     depends_on "rust" => :build
   end
 
