@@ -1,7 +1,7 @@
 class Siggy < Formula
   desc "Terminal-based Signal messenger client"
   homepage "https://siggy.chat"
-  license "GPL-3.0-only"
+  license "AGPL-3.0-only"
   version "1.21.0"
 
   on_macos do
